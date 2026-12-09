@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `abacus` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # abacus
 
 **Quantities validated before a cart is priced — the negative-amount business-logic flaw proven blocked both ways in CI.**
